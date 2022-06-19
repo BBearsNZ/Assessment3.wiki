@@ -15,7 +15,7 @@ Welcome to the assessment_three_sdv503_2022-BBearsNZ wiki!<br>
 Declare the number variables by:<br>
 int num1 = 0; int num2 = 0;<br>
 and<br>
-num1 = Convert.ToDouble(Console.ReadLine()); // convert to a float instead of an integer<br>
+num1 = Convert.ToDouble(Console.ReadLine()); //ToDouble() method to convert a string to a float value instead of integer<br>
 also do for num2.<br>
 
 Next, a list of instructions are needed to inform the user on how to interact with the console app<br>
